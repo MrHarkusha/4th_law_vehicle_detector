@@ -4,7 +4,7 @@ import cv2
 
 TARGET_FPS = 2  # Number of frames to save per second (e.g. 1 or 2)
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 RAW_DIR = PROJECT_ROOT / "data" / "raw_video"
 OUT_DIR = PROJECT_ROOT / "data" / "frames"
 META_PATH = OUT_DIR / "metadata.csv"
