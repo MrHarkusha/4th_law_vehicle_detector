@@ -1,6 +1,7 @@
 .venv/
 __pycache__/
 *.pyc
+runs/*
 data/*
 !data/raw_video/
 !data/raw_video/**
