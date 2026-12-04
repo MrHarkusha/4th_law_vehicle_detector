@@ -4,4 +4,4 @@ __pycache__/
 data/frames
 data/labels
 data/labels_auto
-scripts\model_v3\visual_errors.py
+scripts/model_v3/visual_errors.py
