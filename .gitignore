@@ -1,5 +1,7 @@
 .venv/
 __pycache__/
 *.pyc
-data/raw_videos/
 data/frames
+data/labels
+data/labels_auto
+scripts\model_v3\visual_errors.py
