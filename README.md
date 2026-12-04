@@ -13,6 +13,31 @@ Lebeling:
 
 ------------------------------------------------------------------------------
 
+Install required dependencies:
+pip install opencv-python
+pip install torch torchvision
+pip install transformers
+
+Run scripts:
+1. Extract frames: `puthon scripts/preparation/extract_frames.py`
+2. Add labels to train frames: `python scripts/preparation/auto_label.py --frames-dir data/frames/train --auto-dir data/labels_auto/train --labels-dir data/labels/train`
+3. Add labels to eval frames: `python scripts/preparation/auto_label.py --frames-dir data/frames/eval --auto-dir data/labels_auto/eval --labels-dir data/labels/eval`
+4. (Optional) check labels on train frames: `python scripts/preparation/review_labels.py --frames-dir data/frames/train --labels-dir data/labels/train`
+5. (Optional) check labels on eval frames: `python scripts/preparation/review_labels.py --frames-dir data/frames/eval --labels-dir data/labels/eval`
+6. Check detector: `python scripts/model/detector.py`
+7. Start training: `python scripts/model/train/run_training.py`
+8. Evaluate model: `python scripts/model/evaluation/run_evaluation.py`
+
+
+Example of detector parameters:
+| Parameter / Spec | Value |
+| :--- | :--- |
+| **Backbone** | `mobilenet_v3_small` (ImageNet) |
+| **Total parameters** | `491,485` |
+| **Trainable parameters** | `491,485` |
+| **Input shape** | `(1, 3, 1080, 1920)` |
+| **Output shape** | `(1, 5, 68, 120)` |
+
 # Drone Vehicle Detector (`< 500k` parameters)
 
 > Short 1–2 sentence summary of the pipeline, final parameter count (`491,485`), and evaluation focus across `0–200 m` and `200–400 m`.
