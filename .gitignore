@@ -1,8 +1,8 @@
 .venv/
 __pycache__/
 *.pyc
-data/frames
-data/labels
-data/labels_auto
+data/*
+!data/raw_video/
+!data/raw_video/**
 scripts/model/visual_errors.py
 scripts/preparation/analyze_distances.py
