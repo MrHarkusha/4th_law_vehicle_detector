@@ -5,3 +5,4 @@ data/frames
 data/labels
 data/labels_auto
 scripts/model_v3/visual_errors.py
+scripts/preparation/analyze_distances.py
