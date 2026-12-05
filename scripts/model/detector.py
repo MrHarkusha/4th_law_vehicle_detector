@@ -20,12 +20,9 @@ class VehicleDetector(nn.Module):
         super().__init__()
 
         backbone = models.mobilenet_v3_small(weights=models.MobileNet_V3_Small_Weights.DEFAULT)
-
         self.features = nn.Sequential(*list(backbone.features.children())[:9])
-        feature_channels = 48
-
         self.head = nn.Sequential(
-            nn.Conv2d(feature_channels, 160, kernel_size=3, stride=1, padding=1, bias=False),
+            nn.Conv2d(48, 160, kernel_size=3, stride=1, padding=1, bias=False),
             nn.BatchNorm2d(160),
             nn.SiLU(inplace=True),
             nn.Conv2d(160, 160, kernel_size=3, stride=1, padding=1, bias=False),
@@ -35,8 +32,7 @@ class VehicleDetector(nn.Module):
         )
 
     def forward(self, input_tensor: torch.Tensor) -> torch.Tensor:
-        features = self.features(input_tensor)
-        return self.head(features)
+        return self.head(self.features(input_tensor))
 
 
 if __name__ == "__main__":

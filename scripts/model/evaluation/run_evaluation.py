@@ -274,7 +274,7 @@ def evaluate_distance_range(
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--ckpt", default="runs/model_v3/best_train_loss.pt")
+    parser.add_argument("--ckpt", default="runs/train_results/best_train_loss.pt")
     parser.add_argument("--imgs-dir", default="data/frames/eval")
     parser.add_argument("--lbls-dir", default="data/labels/eval")
     parser.add_argument("--img-w", type=int, default=1920)

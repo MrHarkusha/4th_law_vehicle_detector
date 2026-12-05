@@ -68,13 +68,13 @@ Run scripts:
 ## Results
 | Metric | 0–200 m | 200–400 m |
 | :--- | :---: | :---: |
-| Detection rate (`TP / (TP + FN)`) | 0.302 | 0.454 |
-| Precision (`TP / (TP + FP)`) | 0.744 | 0.351 |
-| False alarms / min (`FP × 60 / N_frames`) | 75.63 | 550.08 |
+| Detection rate (`TP / (TP + FN)`) | 0.344 | 0.414 |
+| Precision (`TP / (TP + FP)`) | 0.749 | 0.361 |
+| False alarms / min (`FP × 60 / N_frames`) | 83.70 | 481.51 |
 | Time to first detection (seconds) | 0.00 | 0.00 |
-| `mAP@0.5` | 0.250 | 0.214 |
+| `mAP@0.5` | 0.299 | 0.188 |
 
-- **Key findings & failure modes:** Precision is higher at `0–200 m` (`0.744`, `TP=435`, `FP=150`, `FN=1004`) than at `200–400 m` (`0.351`, `TP=591`, `FP=1091`, `FN=711`). At longer distances (`200–400 m`), detection rate improves (`0.454` vs. `0.302`), but false alarms per minute jump from `75.63` to `550.08` (`mAP@0.5` mean `0.232`). Missed small/occluded vehicles (`FN`) and background false positives (`FP`) remain the main bottlenecks.
+- **Key findings & failure modes:** Precision is higher at `0–200 m` (`0.749`, `TP=495`, `FP=166`, `FN=944`) than at `200–400 m` (`0.361`, `TP=539`, `FP=955`, `FN=763`). At longer distances (`200–400 m`), detection rate improves (`0.414` vs. `0.344`), but false alarms per minute jump from `83.70` to `481.51` (`mAP@0.5` mean `0.243`). Missed small/occluded vehicles (`FN`) and background false positives (`FP`) remain the main bottlenecks.
 
 ## What next
 * **Next steps & improvements:** Improve small and distant vehicle recall to reduce missed detections (`FN`), add harder negative examples to lower background false positives (`FP`) at `200–400 m`.

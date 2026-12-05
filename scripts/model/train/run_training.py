@@ -87,7 +87,7 @@ def parse_args():
     parser = argparse.ArgumentParser()
     parser.add_argument("--images_dir", default="data/frames/train")
     parser.add_argument("--labels_dir", default="data/labels/train")
-    parser.add_argument("--out-dir", default="runs/model_v3")
+    parser.add_argument("--out-dir", default="runs/train_results")
     parser.add_argument("--img-w", type=int, default=1920)
     parser.add_argument("--img-h", type=int, default=1080)
     parser.add_argument("--epochs", type=int, default=50)

@@ -1,7 +1,9 @@
 .venv/
 __pycache__/
 *.pyc
-runs/*
+runs/**
+!runs/train_results/
+!runs/train_results/best_train_loss.pt
 data/*
 !data/raw_video/
 !data/raw_video/**
